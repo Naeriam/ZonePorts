@@ -11,7 +11,7 @@ Type `/zoneports` (or `/zp`), click the minimap button or set a key binding to o
 Left click uses the teleport. Rings, cloaks and tabards are equipped for you, and your previous gear is put back after teleporting. The search box filters by zone or name, in your game language.
 
 ## World map
-When you open the world map, a small panel lists the teleports that take you to the zone you are looking at. Click its title to minimize it so it doesn't cover the map; it stays minimized until you click it again. It sits in the bottom right corner; drag its title to move it, right click the title to put it back.
+When you open the world map, a small panel lists the teleports that take you to the zone you are looking at. Hover one and its destination zone lights up on the map, with a marker showing its icon. Click its title to minimize it so it doesn't cover the map; it stays minimized until you click it again. It sits in the bottom right corner; drag its title to move it, right click the title to put it back.
 
 ## Finds new teleports by itself
 ZonePorts reads the description of every toy, bag item and equipped item you own. If it talks about teleporting ("Teleports you to…", in your game language), it is listed even if the addon's database doesn't know it yet. New dungeon teleports in the spellbook appear automatically too.

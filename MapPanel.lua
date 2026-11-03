@@ -92,11 +92,13 @@ local function CreatePanel()
 end
 
 function ns.MapPanel_Hide()
+    ns.MapHighlight_Hide()
     if panel and panel:IsShown() then panel:Hide() end
 end
 
 function ns.MapPanel_Update()
     if InCombatLockdown() then return end
+    ns.MapHighlight_Hide() -- the map or the list changed
     local mapID = ShownMapID()
     if not mapID or not ns.db or not ns.db.mapPanel then
         ns.MapPanel_Hide()
@@ -151,6 +153,8 @@ function ns.MapPanel_Update()
         local b = rows[i]
         if not b then
             b = ns.CreateEntryButton(panel)
+            b:HookScript("OnEnter", function(self) ns.MapHighlight_Show(self.entry) end)
+            b:HookScript("OnLeave", function() ns.MapHighlight_Hide() end)
             rows[i] = b
         end
         -- Show the zone only when the map covers several zones
@@ -175,6 +179,10 @@ function ns.MapPanel_Update()
     end
     panel:SetHeight(height)
     panel:Show()
+    -- Keep the zone lit if the list refreshed under the mouse
+    for i = 1, shown do
+        if rows[i]:IsMouseOver() then ns.MapHighlight_Show(rows[i].entry) end
+    end
 end
 
 function ns.MapPanel_Init()

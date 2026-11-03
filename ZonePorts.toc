@@ -3,7 +3,7 @@
 ## X-Curse-Project-ID: 1782008
 ## Title: Zone |cFF66CCFFPorts|r
 ## Author: Velhari-LosErrantes EU
-## Version: 0.1
+## Version: 0.2
 ## IconTexture: Interface\Icons\Spell_Arcane_PortalDalaran
 ## Notes: Every teleport you own (toys, items, spells), sorted by destination zone. Type /zoneports to open.
 ## SavedVariables: ZonePortsDB
@@ -16,4 +16,5 @@ Core.lua
 UI.lua
 Options.lua
 MapPanel.lua
+MapHighlight.lua
 Minimap.lua
