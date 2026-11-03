@@ -1,0 +1,97 @@
+# Teleport candidates already reviewed and left out of Data.lua on purpose (quest items, junk...).
+# tools/zp_tool.py new skips them.
+item:24335  # Orb of Returning
+item:34420  # Captured Legion Scroll
+item:35230  # Darnarian's Scroll of Teleportation
+item:37661  # Gossamer Potion
+item:40582  # Scourgestone
+item:40731  # Transporter Power Cell
+item:43059  # Drakuru's Last Wish
+item:45705  # Argent Tournament Invitation
+item:58964  # Chabal's Fetish
+item:60374  # Maywiki's Fetish
+item:61379  # Gidwin's Hearthstone
+item:62394  # Fire Portal Controller
+item:66061  # Bluescale Sigil
+item:82469  # Ancient Tome of Teleport: Dalaran
+item:104110  # Curious Bronze Timepiece
+item:104113  # Curious Bronze Timepiece
+item:107441  # Bloodmaul Slag Mines Teleporter
+item:119183  # Scroll of Risky Recall
+item:120978  # Ashbringer
+item:122526  # Malinoth's Blood
+item:128832  # Aldrachi Warblades
+item:128872  # The Dreadblades
+item:132122  # Legion Commander's Key
+item:134058  # Teleport: Hall of the Guardian
+item:138448  # Emblem of Margoss
+item:139541  # Sigil of Command
+item:140319  # Khadgar's Beacon
+item:142543  # Scroll of Town Portal
+item:147354  # Lightbound Runestone
+item:147878  # Prophet's Guidestone
+item:147879  # Prophet's Guidestone
+item:150733  # Scroll of Town Portal
+item:157542  # Portal Scroll of Specificity
+item:159224  # Zuldazar Hearthstone
+item:160218  # Portal Scroll of Specificity
+item:160219  # Scroll of Town Portal
+item:162972  # Bloody Apple
+item:163694  # Scroll of Luxurious Recall
+item:167228  # Charm of Returning
+item:169064  # Mountebank's Colorful Cloak
+item:169114  # Personal Time Displacer
+item:172203  # Cracked Hearthstone
+item:173373  # Faol's Hearthstone
+item:173430  # Nexus Teleport Scroll
+item:173523  # Tirisfal Camp Scroll
+item:173526  # Caer Darrow Scroll
+item:173527  # Duskwood Scroll
+item:173528  # Gilded Hearthstone
+item:173530  # Duskwood Scroll
+item:173531  # Blasted Lands Scroll
+item:173532  # Elwynn Forest Scroll
+item:173537  # Glowing Hearthstone
+item:173698  # Karazhan Scroll
+item:173699  # Blasted Lands Scroll
+item:173716  # Mossy Hearthstone
+item:177904  # Deathstone
+item:177905  # Deathstone
+item:178152  # <Broker Adjective> Return Beacon
+item:180817  # Cypher of Relocation
+item:181163  # Scroll of Teleport: Theater of Pain
+item:184340  # Root Cellar VIP Pass
+item:184341  # Nibbled Portalbello
+item:184342  # Large Portalbello
+item:184343  # Healthy Portalbello
+item:184344  # Withered Portalbello
+item:184345  # Glowing Portalbello
+item:184346  # Damp Portalbello
+item:184347  # Slender Portalbello
+item:185764  # Tome of Town Portal
+item:191029  # Lilian's Hearthstone
+item:202046  # Lucky Tortollan Charm
+item:204481  # Morqut Hearth Totem
+item:204802  # Scroll of Teleport: Zskera Vaults
+item:205456  # Lost Dragonscale
+item:205458  # Lost Dragonscale
+item:216712  # Bronze Timepiece
+item:228996  # Relic of Crystal Connections
+item:232575  # Tome of Town Portal
+item:249230  # Temple of Zin-Malor Scroll
+item:249699  # Shadowguard Translocator
+item:252607  # Abundant Beacon
+item:265802  # Tome of Town Portal
+item:265822  # Unstable Mechagon Re-Localizatron
+item:276372  # Lightveil Recall Beacon
+item:276373  # Lightveil Recall Beacon
+spell:412555  # Path of the Naaru
+toy:118427  # Autographed Hearthstone Card
+toy:119210  # Hearthstone Board
+toy:119211  # Golden Hearthstone Card: Lord Jaraxxus
+toy:130158  # Path of Elothir
+toy:130199  # Legion Pocket Portal
+toy:151343  # Hearthstation
+toy:151344  # Hearthstation
+toy:184404  # Ever-Abundant Hearth
+toy:211946  # Hearthstone Game Table

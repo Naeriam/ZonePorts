@@ -1,0 +1,18 @@
+## Category: Utils by Naeriam
+## Interface: 120105
+## Title: Zone |cFF66CCFFPorts|r
+## Author: Velhari-LosErrantes EU
+## Version: 0.1
+## IconTexture: Interface\Icons\Spell_Arcane_PortalDalaran
+## Notes: Every teleport you own (toys, items, spells), sorted by destination zone. Type /zoneports to open.
+## SavedVariables: ZonePortsDB
+## AddonCompartmentFunc: ZonePorts_OnAddonCompartmentClick
+
+Locale.lua
+Data.lua
+ToyList.lua
+Core.lua
+UI.lua
+Options.lua
+MapPanel.lua
+Minimap.lua

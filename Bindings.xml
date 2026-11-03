@@ -1,0 +1,5 @@
+<Bindings>
+    <Binding name="ZONEPORTS_TOGGLE" header="ZONEPORTS" category="ADDONS">
+        ZonePorts_Toggle()
+    </Binding>
+</Bindings>
