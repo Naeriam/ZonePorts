@@ -1,3 +1,4 @@
-# ZonePorts 0.2
+# WoW Patch 12.1.7
 
-- World map panel: hover a teleport to light up its destination zone on the map, with a marker showing its icon
+- Interface number updated
+- Teleport data updated (1 new)

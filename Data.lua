@@ -80,6 +80,7 @@ ns.DATA = {
     { toy = 276370,  map = HOME }, -- Lightveil Hearth Beacon
     { toy = 281136,  map = HOME }, -- Hiveborne Hearthstone
     { toy = 281615,  map = HOME }, -- Shadeweaver's Hearthstone
+    { toy = 288912,  map = HOME }, -- Wood-Cursed Hearthstone
 
     ---------------------------------------------------
     -- Variable destination
