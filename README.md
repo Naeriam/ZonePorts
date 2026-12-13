@@ -27,3 +27,9 @@ The first time you use one of them, ZonePorts writes down where you landed and m
 ## Considerations
 - Teleports can't be used in combat, so the window closes when combat starts
 - Zone names come from the game, so they are always in your language
+
+## Support
+
+If this addon has been useful to you, you can say thanks with a coffee! ☕
+
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/naeriam)
